@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "peter-murray/workflow-application-token-action",
+    "synced_tag": "v5.1.0",
+    "synced_commit": "cb731e00cb6754f584507134ff389dfb3dc42bbc",
+    "archived": false
+  }
+}
