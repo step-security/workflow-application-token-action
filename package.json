@@ -1,5 +1,5 @@
 {
-  "name": "workflow-application-token-action",
+  "name": "@step-security/workflow-application-token-action",
   "version": "5.1.0",
   "description": "GitHub Action to generate a GitHub Application access token for use in GitHub Actions workflows",
   "type": "module",
@@ -20,17 +20,19 @@
     "token"
   ],
   "author": "step-security",
+  "publisher": "step-security",
   "license": "MIT",
   "repository": {
     "url": "git+https://github.com/step-security/workflow-application-token-action.git"
   },
   "engines": {
-    "node": ">=24"
+    "node": ">=24",
+    "npm": ">=11"
   },
   "dependencies": {
     "@actions/core": "^3.0.1",
     "@actions/github": "^9.1.1",
-    "axios": "^1.19.0",
+    "axios": "^1.23.0",
     "jsonwebtoken": "^9.0.2",
     "undici": "^8.4.1"
   },
@@ -40,5 +42,9 @@
     "@vercel/ncc": "^0.44.0",
     "typescript": "^5.5.3",
     "vitest": "^4.1.8"
+  },
+  "homepage": "https://github.com/step-security/workflow-application-token-action#readme",
+  "bugs": {
+    "url": "https://github.com/step-security/workflow-application-token-action/issues"
   }
 }

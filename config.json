@@ -5,8 +5,13 @@
   "action_type": "node",
   "upstream": {
     "repository": "peter-murray/workflow-application-token-action",
-    "synced_tag": "v5.1.0",
-    "synced_commit": "cb731e00cb6754f584507134ff389dfb3dc42bbc",
+    "synced_tag": "v5.1.1",
+    "synced_commit": "dad2b81e50ce3edeb5f3b7ffbd79f731368bd668",
     "archived": false
+  },
+  "build": {
+    "package_manager": "npm@11.12.1",
+    "node_version": "24",
+    "script": "build:actions"
   }
 }
